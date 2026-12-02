@@ -4,134 +4,54 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>TJR Clipping Studio</title>
+<title>NEON CLIPPING</title>
 <style>
-*{box-sizing:border-box}
-body{margin:0;background:#090909;color:#fff;font-family:Arial,sans-serif}
-header{padding:24px;border-bottom:1px solid #292929}
-.logo{font-size:25px;font-weight:900;letter-spacing:2px}
-.logo span{color:#ff3030}
-.tag{color:#888;font-size:12px;margin-top:7px}
-main{padding:22px;max-width:850px;margin:auto}
-.hero{padding:30px 22px;background:linear-gradient(135deg,#351010,#111);border:1px solid #542020;border-radius:16px}
-.hero h1{font-size:30px;margin:0 0 12px}
-.hero p{color:#bbb;line-height:1.6}
-.btn{background:#ff3030;color:white;padding:13px 19px;border:0;border-radius:8px;font-weight:bold;cursor:pointer;margin-top:10px}
-.section{margin-top:30px}
-.section h2{font-size:19px}
-.card{background:#151515;border:1px solid #292929;border-radius:12px;padding:18px;margin:12px 0}
-.card h3{margin-top:0}
-.card p{color:#aaa;font-size:14px;line-height:1.6}
-.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
-.stat{background:#151515;padding:17px;border-radius:10px;border:1px solid #292929}
-.stat strong{font-size:25px;color:#ff4040}
-.stat p{color:#999;font-size:12px}
-input,select{width:100%;padding:13px;background:#090909;color:white;border:1px solid #393939;border-radius:8px;margin:8px 0 15px}
-label{font-size:13px;color:#bbb}
-.clip{border-bottom:1px solid #333;padding:12px 0}
-.clip small{color:#999}
-footer{text-align:center;color:#666;padding:35px;font-size:12px}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#080b09;color:white;font-family:Arial,sans-serif}
+header{padding:25px 8%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #202820}
+.logo{font-size:23px;font-weight:900;color:#b6ff00}
+nav a{color:#aaa;text-decoration:none;margin-left:20px;font-size:14px}
+.hero{text-align:center;padding:110px 20px 90px}
+.tag{color:#b6ff00;border:1px solid #405a00;padding:9px 16px;border-radius:30px;font-size:12px}
+h1{font-size:clamp(42px,8vw,76px);margin:30px 0 15px;font-weight:900;line-height:1.05}
+h1 span{color:#b6ff00}
+.hero p{color:#999;font-size:17px;line-height:1.7;max-width:550px;margin:0 auto 30px}
+.btn{display:inline-block;background:#b6ff00;color:#080b09;padding:16px 30px;border-radius:7px;text-decoration:none;font-weight:bold}
+section{padding:65px 8%;text-align:center}
+h2{font-size:32px;margin-bottom:35px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:#111712;border:1px solid #263126;padding:30px 20px;border-radius:12px;text-align:left}
+.card h3{color:#b6ff00;margin-bottom:14px}
+.card p{color:#999;line-height:1.7;font-size:14px}
+footer{text-align:center;padding:30px;color:#666;border-top:1px solid #202820;font-size:13px}
 </style>
 </head>
 <body>
 <header>
-<div class="logo">TJR<span> CLIPPING</span></div>
-<div class="tag">YOUR PERSONAL CLIPPING STUDIO</div>
+<div class="logo">NEON CLIPPING.</div>
+<nav><a href="#about">About</a><a href="#steps">How it works</a></nav>
 </header>
-
-<main>
-<section class="hero">
-<h1>TURN MOMENTS INTO VIRAL CLIPS.</h1>
-<p>Find the best moments from TJR videos. Create short-form content and grow your clipping account.</p>
-<button class="btn" onclick="document.getElementById('workflow').scrollIntoView({behavior:'smooth'})">START CLIPPING →</button>
-</section>
-
-<section class="section">
-<h2>YOUR DASHBOARD</h2>
-<div class="stats">
-<div class="stat"><strong id="clips">0</strong><p>CLIPS CREATED</p></div>
-<div class="stat"><strong id="posts">0</strong><p>CLIPS POSTED</p></div>
+<div class="hero">
+<span class="tag">THE CREATOR REVOLUTION</span>
+<h1>TURN MOMENTS<br>INTO <span>MONEY.</span></h1>
+<p>Find viral moments. Create powerful clips. Grow your audience. Start your clipping journey with Neon Clipping.</p>
+<a class="btn" href="#steps">START CLIPPING ↗</a>
+</div>
+<section id="about">
+<h2>WHY NEON CLIPPING?</h2>
+<div class="cards">
+<div class="card"><h3>01 / CREATE</h3><p>Turn long videos into short, engaging content.</p></div>
+<div class="card"><h3>02 / PUBLISH</h3><p>Share your clips on Instagram Reels, TikTok and YouTube Shorts.</p></div>
+<div class="card"><h3>03 / GROW</h3><p>Build your audience and discover new opportunities.</p></div>
 </div>
 </section>
-
-<section class="section" id="workflow">
-<h2>✂️ CLIP WORKFLOW</h2>
-<div class="card"><h3>01 — Find a moment</h3><p>Choose an exciting moment from an authorized TJR campaign video.</p></div>
-<div class="card"><h3>02 — Create your clip</h3><p>Choose a 15–30 second moment. Add subtitles and edit for vertical video.</p></div>
-<div class="card"><h3>03 — Prepare your post</h3><p>Write an engaging caption and include #TJR.</p></div>
+<section id="steps">
+<h2>YOUR JOURNEY STARTS HERE.</h2>
+<p style="color:#999;margin-bottom:25px">Create. Post. Grow. Repeat.</p>
+<a class="btn" href="https://www.instagram.com/">START CREATING ↗</a>
 </section>
-
-<section class="section">
-<h2>📋 CLIP TRACKER</h2>
-<div class="card">
-<label>Clip name</label>
-<input id="clipName" placeholder="Enter clip name">
-<label>Platform</label>
-<select id="platform">
-<option>Instagram Reels</option>
-<option>TikTok</option>
-<option>YouTube Shorts</option>
-</select>
-<label>Status</label>
-<select id="status">
-<option>Created</option>
-<option>Posted</option>
-</select>
-<button class="btn" onclick="addClip()">ADD CLIP +</button>
-<div id="clipList"></div>
-</div>
-</section>
-
-<section class="section">
-<h2>📱 POSTING CHECKLIST</h2>
-<div class="card">
-<p><input type="checkbox" style="width:auto"> Video is 15–30 seconds</p>
-<p><input type="checkbox" style="width:auto"> Subtitles added</p>
-<p><input type="checkbox" style="width:auto"> Caption prepared</p>
-<p><input type="checkbox" style="width:auto"> #TJR included</p>
-<p><input type="checkbox" style="width:auto"> Audience targeting requirements considered</p>
-</div>
-</section>
-</main>
-
-<footer>TJR CLIPPING STUDIO · BUILT FOR CREATORS</footer>
-
-<script>
-let created=0;
-let posted=0;
-
-function addClip(){
-const name=document.getElementById("clipName").value.trim();
-const platform=document.getElementById("platform").value;
-const status=document.getElementById("status").value;
-
-if(!name){
-alert("Please enter a clip name!");
-return;
-}
-
-created++;
-if(status==="Posted") posted++;
-
-document.getElementById("clips").textContent=created;
-document.getElementById("posts").textContent=posted;
-
-const item=document.createElement("div");
-item.className="clip";
-
-const title=document.createElement("strong");
-title.textContent=name;
-
-const details=document.createElement("small");
-details.textContent=" — "+platform+" · "+status;
-
-item.appendChild(title);
-item.appendChild(details);
-document.getElementById("clipList").appendChild(item);
-
-document.getElementById("clipName").value="";
-}
-</script>
+<footer>© 2026 NEON CLIPPING. BUILT FOR CREATORS.</footer>
 </body>
 </html>
+
 
